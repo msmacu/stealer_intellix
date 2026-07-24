@@ -1,0 +1,17 @@
+C:\Users\000\Desktop\reinstall\clowns\bin\Release\net48\Stealerv37.exe.config
+C:\Users\000\Desktop\reinstall\clowns\bin\Release\net48\Stealerv37.exe
+C:\Users\000\Desktop\reinstall\clowns\bin\Release\net48\Stealerv37.pdb
+C:\Users\000\Desktop\reinstall\clowns\obj\Release\net48\aoStealerv35_c6.csproj.AssemblyReference.cache
+C:\Users\000\Desktop\reinstall\clowns\obj\Release\net48\aoStealerv35_c6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\000\Desktop\reinstall\clowns\obj\Release\net48\aoStealerv35_c6.csproj.CoreCompileInputs.cache
+C:\Users\000\Desktop\reinstall\clowns\obj\Release\net48\Stealerv37.exe
+C:\Users\000\Desktop\reinstall\clowns\obj\Release\net48\Stealerv37.pdb
+C:\Users\000\Desktop\reinstall\clowns\obj\Release\net48\Stealerv37.exe.config
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\bin\Release\net48\stub.exe.config
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\bin\Release\net48\stub.exe
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\bin\Release\net48\stub.pdb
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\obj\Release\net48\aoStealerv35_c6.csproj.AssemblyReference.cache
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\obj\Release\net48\aoStealerv35_c6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\obj\Release\net48\aoStealerv35_c6.csproj.CoreCompileInputs.cache
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\obj\Release\net48\stub.exe
+C:\Users\000\Desktop\cloader\Code-Cave-master\Code Cave\Release\pord\xuy\obj\Release\net48\stub.pdb

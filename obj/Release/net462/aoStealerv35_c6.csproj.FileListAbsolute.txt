@@ -1,0 +1,17 @@
+C:\Users\www\Documents\cvmegus\stealerv37\bin\Release\net462\Stealerv37.exe.config
+C:\Users\www\Documents\cvmegus\stealerv37\bin\Release\net462\Stealerv37.exe
+C:\Users\www\Documents\cvmegus\stealerv37\bin\Release\net462\Stealerv37.pdb
+C:\Users\www\Documents\cvmegus\stealerv37\obj\Release\net462\aoStealerv35_c6.csproj.AssemblyReference.cache
+C:\Users\www\Documents\cvmegus\stealerv37\obj\Release\net462\aoStealerv35_c6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\www\Documents\cvmegus\stealerv37\obj\Release\net462\aoStealerv35_c6.csproj.CoreCompileInputs.cache
+C:\Users\www\Documents\cvmegus\stealerv37\obj\Release\net462\Stealerv37.exe
+C:\Users\www\Documents\cvmegus\stealerv37\obj\Release\net462\Stealerv37.pdb
+C:\Users\www\Documents\cvmegus\stealerv37\obj\Release\net462\Stealerv37.exe.config
+C:\Users\www\Desktop\clowns\bin\Release\net462\Stealerv37.exe.config
+C:\Users\www\Desktop\clowns\bin\Release\net462\Stealerv37.exe
+C:\Users\www\Desktop\clowns\bin\Release\net462\Stealerv37.pdb
+C:\Users\www\Desktop\clowns\obj\Release\net462\aoStealerv35_c6.csproj.AssemblyReference.cache
+C:\Users\www\Desktop\clowns\obj\Release\net462\aoStealerv35_c6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\www\Desktop\clowns\obj\Release\net462\aoStealerv35_c6.csproj.CoreCompileInputs.cache
+C:\Users\www\Desktop\clowns\obj\Release\net462\Stealerv37.exe
+C:\Users\www\Desktop\clowns\obj\Release\net462\Stealerv37.pdb

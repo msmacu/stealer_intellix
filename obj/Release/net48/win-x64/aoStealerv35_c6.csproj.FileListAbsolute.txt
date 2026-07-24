@@ -1,0 +1,7 @@
+/Users/jessiepinkmen/Desktop/Intellix/bin/Release/net48/win-x64/stub.exe.config
+/Users/jessiepinkmen/Desktop/Intellix/bin/Release/net48/win-x64/stub.exe
+/Users/jessiepinkmen/Desktop/Intellix/bin/Release/net48/win-x64/stub.pdb
+/Users/jessiepinkmen/Desktop/Intellix/obj/Release/net48/win-x64/aoStealerv35_c6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jessiepinkmen/Desktop/Intellix/obj/Release/net48/win-x64/aoStealerv35_c6.csproj.CoreCompileInputs.cache
+/Users/jessiepinkmen/Desktop/Intellix/obj/Release/net48/win-x64/stub.exe
+/Users/jessiepinkmen/Desktop/Intellix/obj/Release/net48/win-x64/stub.pdb
